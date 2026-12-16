@@ -145,7 +145,7 @@
               templateId: 140053,
               templateArgs: {
                 NAME: '장종국',
-                IMAGE: new URL('assets/share.png?v=2', url).href,
+                IMAGE: new URL('assets/share.png?v=3', url).href,
                 CARD_PATH: cardPath
               }
             });
