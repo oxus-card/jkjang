@@ -17,8 +17,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #37dc
 .business-card{width:100%;max-width:480px;container-type:inline-size;background:#fff;border-radius:30px;overflow:hidden;box-shadow:0 18px 65px #29496616,0 2px 5px #29496607;animation:arrive .45s ease-out}
 .page-signature{font-size:9px;letter-spacing:1.7px;color:#82949d;margin:22px 0 0}.page-signature span{margin:0 7px}
 @keyframes arrive{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+.contact-section {margin-bottom: clamp(16px, 5vw, 22px)}
 .profile{height:87.1cqw;position:relative;isolation:isolate;background:#b8d0de url("assets/building.webp") center top/100% auto no-repeat;color:#fff}
-.intro{position:absolute;top:7cqw;left:3cqw;right:3cqw;display:flex;align-items:center;justify-content:center;gap:2.55cqw;color:#1b2429;margin:0;white-space:nowrap;line-height:1.25}
+.intro{display:none;position:absolute;top:7cqw;left:3cqw;right:3cqw;display:flex;align-items:center;justify-content:center;gap:2.55cqw;color:#1b2429;margin:0;white-space:nowrap;line-height:1.25}
 .since{font:400 4.15cqw/1.2 Georgia,"Times New Roman",serif}
 .intro-rule{width:1px;height:3.5cqw;background:#3d4b50;opacity:.85;flex-shrink:0}
 .intro-copy{font-size:3.08cqw;letter-spacing:-.09cqw;font-weight:650}
@@ -49,7 +50,7 @@ h1 span{font-weight:300;margin-inline:1.25cqw}
 .contact-icon svg{width:7.2cqw;height:7.2cqw;stroke-width:1.15}
 .address-row{min-height:24cqw;align-items:center}
 .address{font-size:4.08cqw;line-height:1.47;letter-spacing:-.12cqw}
-.care-message{display:flex;align-items:center;justify-content:center;gap:3.5cqw;margin:8.1cqw 6.75cqw 8.2cqw;color:#63e3e7}
+.care-message{display:flex;align-items:center;justify-content:center;gap:3.5cqw;margin:8.1cqw 6.75cqw 8.2cqw;color:#63e3e7;display:none}
 .care-icon{width:15.9cqw;height:13.5cqw;stroke:none}
 .care-message p{border:1px solid currentColor;border-radius:1.7cqw;margin:0;padding:2cqw 2.3cqw;flex:1;text-align:center;font-size:3.15cqw;line-height:1.43;font-weight:600;letter-spacing:-.12cqw;white-space:nowrap}
 .card-actions{display:grid;grid-template-columns:1fr 1fr;gap:2.2cqw;padding-inline:3.05cqw;padding-bottom:env(safe-area-inset-bottom)}
