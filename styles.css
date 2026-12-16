@@ -80,5 +80,5 @@ dialog{width:calc(100% - 32px);max-width:400px;max-height:calc(100svh - 48px);pa
 #open-vcard svg{width:17px;height:17px}
 
 /* Contact row affordance, matching the Song card */
-.contact-row{gap:2cqw}
+.contact-row{gap:4cqw}
 .row-arrow{width:15px;height:15px;flex-shrink:0;color:#d3f3ecb3}
