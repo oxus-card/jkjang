@@ -78,3 +78,7 @@ dialog{width:calc(100% - 32px);max-width:400px;max-height:calc(100svh - 48px);pa
 #open-vcard{background:#0865b4;color:#fff;border-color:#0865b4;gap:8px}
 @media (hover: hover) and (pointer: fine){#open-vcard:hover{background:#04569d;border-color:#04569d}}
 #open-vcard svg{width:17px;height:17px}
+
+/* Contact row affordance, matching the Song card */
+.contact-row{gap:2cqw}
+.row-arrow{width:15px;height:15px;flex-shrink:0;color:#d3f3ecb3}
