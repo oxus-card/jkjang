@@ -1,12 +1,8 @@
 BEGIN:VCARD
 VERSION:3.0
-N:장;종국;;;
-FN:장종국 (JANG JONG KUK)
-ORG:옥서스 OXUS;영업본부;국내영업팀
-TITLE:차장 / Sales Manager
-TEL;TYPE=CELL,VOICE:01051871802
-EMAIL;TYPE=INTERNET,WORK:jkjang@oxus.co.kr
+N:;옥서스 장종국 차장;;;
+FN:옥서스 장종국 차장
+TEL;TYPE=CELL:01051871802
+EMAIL;TYPE=INTERNET:jkjang@oxus.co.kr
 URL:https://www.oxus.co.kr/
-ADR;TYPE=WORK:;;광나루로56길 85\, 테크노마트21 사무동 2604~5
- 호;광진구;서울시;;대한민국
 END:VCARD
