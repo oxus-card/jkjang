@@ -18,7 +18,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #37dc
 .page-signature{font-size:9px;letter-spacing:1.7px;color:#82949d;margin:22px 0 0}.page-signature span{margin:0 7px}
 @keyframes arrive{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
 .contact-section {margin-bottom: clamp(16px, 5vw, 22px)}
-.profile{height:87.1cqw;position:relative;isolation:isolate;background:#b8d0de url("assets/building.webp") center top/100% auto no-repeat;color:#fff}
+.profile{height:87.1cqw;position:relative;isolation:isolate;background:#b8d0de url("assets/building.webp") center -40px/100% auto no-repeat;color:#fff}
 .intro{position:absolute;top:7cqw;left:3cqw;right:3cqw;display:flex;align-items:center;justify-content:center;gap:2.55cqw;color:#1b2429;margin:0;white-space:nowrap;line-height:1.25}
 .since{font:400 4.15cqw/1.2 Georgia,"Times New Roman",serif}
 .intro-rule{width:1px;height:3.5cqw;background:#3d4b50;opacity:.85;flex-shrink:0}
