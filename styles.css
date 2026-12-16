@@ -14,7 +14,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.65;strok
 button[hidden]{display:none!important}
 button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #37dce5;outline-offset:4px}
 .page{min-height:100svh;padding:48px 20px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse at 5% 4%,#dceaf5 0,transparent 55%),radial-gradient(ellipse at 95% 95%,#dceee5 0,transparent 50%)}
-.business-card{width:100%;max-width:480px;container-type:inline-size;background:#fff;border-radius:30px;overflow:hidden;box-shadow:0 18px 65px rgba(41,73,102,.2),0 2px 5px rgba(41,73,102,.15);animation:arrive .45s ease-out}
+.business-card{width:100%;max-width:480px;container-type:inline-size;background:#fff;border-radius:30px;overflow:hidden;box-shadow:0 18px 65px #29496616,0 2px 5px #29496607;animation:arrive .45s ease-out}
 .page-signature{font-size:9px;letter-spacing:1.7px;color:#82949d;margin:22px 0 0}.page-signature span{margin:0 7px}
 @keyframes arrive{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
 .profile{height:87.1cqw;position:relative;isolation:isolate;background:#b8d0de url("assets/building.webp") center top/100% auto no-repeat;color:#fff}
