@@ -46,8 +46,8 @@ h1 span{font-weight:300;margin-inline:1.25cqw}
 .contact-body{display:block;min-width:0;flex:1}
 .contact-label{display:block;color:#69e1e7;font-size:3.05cqw;line-height:1.25;font-weight:500;margin-bottom:2.25cqw}
 .contact-value{display:block;font-size:5.1cqw;line-height:1.25;font-weight:430;letter-spacing:-.07cqw;overflow-wrap:anywhere}
-.contact-icon{display:grid;place-items:center;flex-shrink:0;color:var(--aqua);width:7.2cqw;height:8cqw}
-.contact-icon svg{width:7.2cqw;height:7.2cqw;stroke-width:1.15}
+.contact-icon{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:37px;height:37px;background:#ffffff0f;border:1px solid #ffffff2b;border-radius:12px;color:#c7f2ed}
+.contact-icon svg{width:20px;height:20px}
 .address-row{min-height:24cqw;align-items:center}
 .address{font-size:4.08cqw;line-height:1.47;letter-spacing:-.12cqw}
 .care-message{display:flex;align-items:center;justify-content:center;gap:3.5cqw;margin:8.1cqw 6.75cqw 8.2cqw;color:#63e3e7;display:none}
